@@ -156,19 +156,3 @@ Tras aplicar `provision/hardening.sh`, se repitió exactamente el mismo escaneo 
 3. **Incompatibilidad de versión de PHP con un plugin:** la versión actual de `contact-form-7` exigía PHP 8.3, mientras que Debian 12 instala PHP 8.2 por defecto. **Solución:** se sustituyó por `wp-super-cache`, compatible con PHP 8.2.
 4. **Permisos de lectura de `wp-config.php` al ejecutar WP-CLI:** al ejecutar comandos `wp` como usuario `vagrant` se producía `Permission denied` debido a los permisos `640` asignados a `www-data`. **Solución:** se ejecutaron los comandos mediante `sudo -u www-data wp ...`.
 5. **Expansión de caracteres en `sed` dentro de `hardening.sh`:** al usar comillas dobles en Bash para insertar expresiones regulares con `$` en Nginx, el intérprete expandía el símbolo como variable vacía. **Solución:** se utilizaron comillas simples (`'...'`) en la expresión de `sed` y se añadió una comprobación con `grep -q` para garantizar su idempotencia.
-
----
-
-## 6. Screencast de demostración
-
-- **Vídeo con la comprobación funcional completa:** [Enlace al screencast](PEGA_AQUI_EL_ENLACE_DE_TU_VIDEO)
-
----
-
-## 7. Bibliografía
-
-- Documentación oficial de Vagrant y proveedor VirtualBox: https://developer.hashicorp.com/vagrant/docs
-- Documentación oficial de WP-CLI: https://developer.wordpress.org/cli/commands/
-- Documentación oficial de Nginx (módulos HTTP, SSL y HTTP/2): https://nginx.org/en/docs/
-- Repositorio y documentación oficial de WPScan: https://github.com/wpscanteam/wpscan
-- **Uso de herramientas de Inteligencia Artificial:** se utilizó **Gemini** (Google) el **13 de diciembre de 2026** como apoyo para estructurar los scripts de aprovisionamiento Bash, depurar errores de sintaxis en `sed` e incompatibilidades de versión de PHP con plugins de WordPress, y organizar la tabla del informe de auditoría.

@@ -1,22 +1,5 @@
 # Práctica: Despliegue de WordPress sobre pila LEMP con HTTPS, hardening y WPScan
 
-## Índice
-
-1. [Introducción](#1-introducción)
-2. [Infraestructura y estructura del proyecto](#2-infraestructura-y-estructura-del-proyecto)
-3. [Aprovisionamiento paso a paso](#3-aprovisionamiento-paso-a-paso)
-   - [3.1. Vagrantfile y variables de entorno (.env)](#31-vagrantfile-y-variables-de-entorno-env)
-   - [3.2. Pila LEMP (provision/lemp.sh)](#32-pila-lemp-provisionlempsh)
-   - [3.3. Instalación y configuración de WordPress (provision/wordpress.sh)](#33-instalación-y-configuración-de-wordpress-provisionwordpresssh)
-   - [3.4. HTTPS, redirección y HTTP/2 (provision/https.sh)](#34-https-redirección-y-http2-provisionhttpssh)
-   - [3.5. Refuerzo de seguridad (provision/hardening.sh)](#35-refuerzo-de-seguridad-provisionhardeningsh)
-4. [Informe de auditoría con WPScan](#4-informe-de-auditoría-con-wpscan)
-5. [Problemas encontrados y soluciones](#5-problemas-encontrados-y-soluciones)
-6. [Screencast de demostración](#6-screencast-de-demostración)
-7. [Bibliografía](#7-bibliografía)
-
----
-
 ## 1. Introducción
 
 En esta práctica se automatiza el despliegue completo del gestor de contenidos **WordPress** sobre una pila **LEMP** (Linux, Nginx, MariaDB y PHP-FPM) utilizando **Vagrant** y **VirtualBox**, de modo que toda la infraestructura y los servicios queden operativos ejecutando únicamente `vagrant up`, sin intervención manual posterior.

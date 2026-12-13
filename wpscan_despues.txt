@@ -1,0 +1,79 @@
+_______________________________________________________________
+         __          _______   _____
+         \ \        / /  __ \ / ____|
+          \ \  /\  / /| |__) | (___   ___  __ _ _ __ ®
+           \ \/  \/ / |  ___/ \___ \ / __|/ _` | '_ \
+            \  /\  /  | |     ____) | (__| (_| | | | |
+             \/  \/   |_|    |_____/ \___|\__,_|_| |_|
+
+         WordPress Security Scanner by the WPScan Team
+                         Version 3.8.28
+       Sponsored by Automattic - https://automattic.com/
+       @_WPScan_, @ethicalhack3r, @erwan_lr, @firefart
+_______________________________________________________________
+
+[32m[+][0m URL: https://localhost/ [::1]
+[32m[+][0m Effective URL: https://localhost:8443/
+[32m[+][0m Started: Sun Dec 13 17:27:54 2026
+
+Interesting Finding(s):
+
+[32m[+][0m XML-RPC seems to be enabled: https://localhost/xmlrpc.php
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 100%
+ | References:
+ |  - http://codex.wordpress.org/XML-RPC_Pingback_API
+ |  - https://www.rapid7.com/db/modules/auxiliary/scanner/http/wordpress_ghost_scanner/
+ |  - https://www.rapid7.com/db/modules/auxiliary/dos/http/wordpress_xmlrpc_dos/
+ |  - https://www.rapid7.com/db/modules/auxiliary/scanner/http/wordpress_xmlrpc_login/
+ |  - https://www.rapid7.com/db/modules/auxiliary/scanner/http/wordpress_pingback_access/
+
+[32m[+][0m WordPress readme found: https://localhost/readme.html
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 100%
+
+[32m[+][0m The external WP-Cron seems to be enabled: https://localhost/wp-cron.php
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 60%
+ | References:
+ |  - https://www.iplocation.net/defend-wordpress-from-ddos
+ |  - https://github.com/wpscanteam/wpscan/issues/1299
+
+[32m[+][0m WordPress version 7.2 identified (Latest, released on 2026-12-08).
+ | Found By: Opml Generator (Aggressive Detection)
+ |  - https://localhost/wp-links-opml.php, Match: 'generator="WordPress/7.2"'
+ | Confirmed By: Query Parameter In Install Page (Aggressive Detection)
+ |  - https://localhost:8443/wp-includes/css/dashicons.min.css?ver=7.2
+ |  - https://localhost:8443/wp-includes/css/buttons.min.css?ver=7.2
+ |  - https://localhost:8443/wp-admin/css/forms.min.css?ver=7.2
+ |  - https://localhost:8443/wp-admin/css/l10n.min.css?ver=7.2
+ |  - https://localhost:8443/wp-admin/css/install.min.css?ver=7.2
+
+[34m[i][0m The main theme could not be detected.
+
+[32m[+][0m Enumerating Vulnerable Plugins (via Passive Methods)
+
+[34m[i][0m No plugins Found.
+
+[32m[+][0m Enumerating Vulnerable Themes (via Passive and Aggressive Methods)
+
+ Checking Known Locations -: |=============================================|
+
+[34m[i][0m No themes Found.
+
+[32m[+][0m Enumerating Users (via Passive and Aggressive Methods)
+
+ Brute Forcing Author IDs -: |=============================================|
+
+[34m[i][0m No Users Found.
+
+[33m[!][0m No WPScan API Token given, as a result vulnerability data has not been output.
+[33m[!][0m You can get a free API token with 25 daily requests by registering at https://wpscan.com/register
+
+[32m[+][0m Finished: Sun Dec 13 17:28:15 2026
+[32m[+][0m Requests Done: 666
+[32m[+][0m Cached Requests: 54
+[32m[+][0m Data Sent: 169.284 KB
+[32m[+][0m Data Received: 128.05 KB
+[32m[+][0m Memory used: 277.336 MB
+[32m[+][0m Elapsed time: 00:00:20
